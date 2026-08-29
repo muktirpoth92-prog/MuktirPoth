@@ -1,0 +1,1654 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>মুক্তির পথ | মাদকাসক্তি নিরাময় কেন্দ্র</title>
+    <meta name="description" content="মুক্তির পথ - ধৈর্য মাদক থেকে মুক্তির পথ। ইসলামিক নিয়মে মাদকাসক্তদের নিরাময় কেন্দ্র। পাঁচ ওয়াক্ত নামাজ, আমল ও আধ্যাত্মিক চিকিৎসা।">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary: #0d7377;
+            --primary-dark: #085456;
+            --primary-light: #14919b;
+            --secondary: #c9a227;
+            --secondary-light: #e8c547;
+            --bg: #f8faf9;
+            --bg-dark: #0a2e2f;
+            --text: #1a2e2f;
+            --text-light: #5a6e6f;
+            --white: #ffffff;
+            --shadow: 0 10px 40px rgba(13, 115, 119, 0.12);
+            --shadow-lg: 0 20px 60px rgba(13, 115, 119, 0.18);
+            --radius: 16px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Noto Sans Bengali', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4 {
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        .arabic {
+            font-family: 'Amiri', serif;
+        }
+
+        /* Header */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 2px 20px rgba(0,0,0,0.06);
+            transition: var(--transition);
+        }
+
+        .header.scrolled {
+            box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0.8rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            text-decoration: none;
+            color: var(--primary);
+        }
+
+        .logo img {
+            height: 52px;
+            width: auto;
+            object-fit: contain;
+            display: block;
+        }
+
+        .logo-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.4rem;
+            box-shadow: 0 4px 15px rgba(13, 115, 119, 0.3);
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-text strong {
+            font-size: 1.35rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        .logo-text span {
+            font-size: 0.7rem;
+            color: var(--text-light);
+            font-weight: 400;
+        }
+
+        /* Footer logo on dark background */
+        .footer-brand .logo img {
+            height: 80px;
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 8px 12px;
+        }
+
+        /* Header logo size on mobile */
+        @media (max-width: 768px) {
+            .logo img {
+                height: 42px;
+            }
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 500;
+            font-size: 0.95rem;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--primary);
+            background: rgba(13, 115, 119, 0.08);
+        }
+
+        .nav-cta {
+            background: linear-gradient(135deg, var(--primary), var(--primary-light)) !important;
+            color: white !important;
+            padding: 0.6rem 1.4rem !important;
+            border-radius: 50px !important;
+            box-shadow: 0 4px 15px rgba(13, 115, 119, 0.3);
+        }
+
+        .nav-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(13, 115, 119, 0.4) !important;
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary)) !important;
+        }
+
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--primary);
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            background: linear-gradient(160deg, #0a2e2f 0%, #0d7377 40%, #14919b 100%);
+            overflow: hidden;
+            padding-top: 80px;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(201, 162, 39, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(255,255,255,0.08) 0%, transparent 40%),
+                url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            pointer-events: none;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 3rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-text {
+            color: white;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255,255,255,0.12);
+            border: 1px solid rgba(255,255,255,0.2);
+            padding: 0.45rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            margin-bottom: 1.5rem;
+            backdrop-filter: blur(8px);
+        }
+
+        .hero-badge i {
+            color: var(--secondary-light);
+        }
+
+        .hero h1 {
+            font-size: clamp(2.4rem, 5vw, 3.5rem);
+            margin-bottom: 0.8rem;
+            letter-spacing: -0.02em;
+        }
+
+        .hero-slogan {
+            font-size: clamp(1.15rem, 2.5vw, 1.5rem);
+            color: var(--secondary-light);
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        .hero-slogan::before {
+            content: '';
+            width: 40px;
+            height: 3px;
+            background: var(--secondary);
+            border-radius: 2px;
+        }
+
+        .hero-desc {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            margin-bottom: 2rem;
+            max-width: 520px;
+            line-height: 1.8;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 0.9rem 1.8rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            font-family: inherit;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--secondary), var(--secondary-light));
+            color: var(--bg-dark);
+            box-shadow: 0 6px 25px rgba(201, 162, 39, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 35px rgba(201, 162, 39, 0.5);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: white;
+            border: 2px solid rgba(255,255,255,0.4);
+        }
+
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.1);
+            border-color: white;
+            transform: translateY(-3px);
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--secondary-light);
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            opacity: 0.8;
+        }
+
+        .hero-visual {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 24px;
+            padding: 2.5rem;
+            text-align: center;
+            color: white;
+            max-width: 340px;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(201,162,39,0.1) 0%, transparent 60%);
+            animation: pulse 8s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.5; }
+            50% { transform: scale(1.1); opacity: 0.8; }
+        }
+
+        .hero-card-icon {
+            width: 90px;
+            height: 90px;
+            background: linear-gradient(135deg, var(--secondary), var(--secondary-light));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 2.5rem;
+            color: var(--bg-dark);
+            box-shadow: 0 10px 30px rgba(201, 162, 39, 0.4);
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.8rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-card p {
+            opacity: 0.9;
+            font-size: 0.95rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-card .quran {
+            margin-top: 1.5rem;
+            padding-top: 1.2rem;
+            border-top: 1px solid rgba(255,255,255,0.2);
+            font-size: 0.9rem;
+            opacity: 0.85;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-card .quran .arabic {
+            font-size: 1.3rem;
+            display: block;
+            margin-bottom: 0.4rem;
+            color: var(--secondary-light);
+        }
+
+        /* Sections Common */
+        .section {
+            padding: 5rem 1.5rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3.5rem;
+        }
+
+        .section-badge {
+            display: inline-block;
+            background: rgba(13, 115, 119, 0.1);
+            color: var(--primary);
+            padding: 0.4rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .section-header h2 {
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            color: var(--bg-dark);
+            margin-bottom: 0.8rem;
+        }
+
+        .section-header p {
+            color: var(--text-light);
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 1.05rem;
+        }
+
+        /* About */
+        .about {
+            background: white;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3.5rem;
+            align-items: center;
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        .about-image-main {
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            border-radius: 24px;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 5rem;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-image-main::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.08'%3E%3Cpath d='M20 20.5V18H0v-2h20v-2H0v-2h20v-2H0V8h20V6H0V4h20V2H0V0h22v20h2V0h2v20h2V0h2v20h2V0h2v22H20v-1.5zM0 20h2v20H0V20zm4 0h2v20H4V20zm4 0h2v20H8V20zm4 0h2v20h-2V20zm4 0h2v20h-2V20zm4 0h2v20h-2V20zm4 0h2v20h-2V20zm4 0h2v20h-2V20z'/%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .about-float {
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            background: white;
+            border-radius: 16px;
+            padding: 1.2rem 1.5rem;
+            box-shadow: var(--shadow-lg);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .about-float i {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--secondary), var(--secondary-light));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--bg-dark);
+            font-size: 1.3rem;
+        }
+
+        .about-float strong {
+            display: block;
+            font-size: 1.1rem;
+            color: var(--bg-dark);
+        }
+
+        .about-float span {
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+
+        .about-content h3 {
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+            color: var(--bg-dark);
+        }
+
+        .about-content p {
+            color: var(--text-light);
+            margin-bottom: 1.2rem;
+            font-size: 1.05rem;
+        }
+
+        .about-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.8rem;
+            background: var(--bg);
+            border-radius: 12px;
+            transition: var(--transition);
+        }
+
+        .feature-item:hover {
+            background: rgba(13, 115, 119, 0.08);
+            transform: translateX(4px);
+        }
+
+        .feature-item i {
+            width: 40px;
+            height: 40px;
+            background: rgba(13, 115, 119, 0.12);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+
+        .feature-item span {
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        /* Services */
+        .services {
+            background: var(--bg);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.8rem;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 2rem;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 1px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+            border-color: rgba(13, 115, 119, 0.15);
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            transform: scaleX(0);
+            transition: var(--transition);
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-icon {
+            width: 64px;
+            height: 64px;
+            background: linear-gradient(135deg, rgba(13, 115, 119, 0.12), rgba(20, 145, 155, 0.18));
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6rem;
+            color: var(--primary);
+            margin-bottom: 1.3rem;
+            transition: var(--transition);
+        }
+
+        .service-card:hover .service-icon {
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+            transform: scale(1.08);
+        }
+
+        .service-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.7rem;
+            color: var(--bg-dark);
+        }
+
+        .service-card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* Islamic Approach */
+        .islamic {
+            background: linear-gradient(160deg, #0a2e2f 0%, #0d7377 100%);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .islamic::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M50 50c0-5.523 4.477-10 10-10s10 4.477 10 10-4.477 10-10 10c0 5.523-4.477 10-10 10s-10-4.477-10-10 4.477-10 10-10zM10 10c0-5.523 4.477-10 10-10s10 4.477 10 10-4.477 10-10 10c0 5.523-4.477 10-10 10S0 25.523 0 20s4.477-10 10-10zm10 8c4.418 0 8-3.582 8-8s-3.582-8-8-8-8 3.582-8 8 3.582 8 8 8zm40 40c4.418 0 8-3.582 8-8s-3.582-8-8-8-8 3.582-8 8 3.582 8 8 8z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            pointer-events: none;
+        }
+
+        .islamic .section-badge {
+            background: rgba(255,255,255,0.15);
+            color: var(--secondary-light);
+        }
+
+        .islamic .section-header h2 {
+            color: white;
+        }
+
+        .islamic .section-header p {
+            color: rgba(255,255,255,0.8);
+        }
+
+        .islamic-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .islamic-card {
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.15);
+            border-radius: var(--radius);
+            padding: 2rem 1.5rem;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            transition: var(--transition);
+        }
+
+        .islamic-card:hover {
+            background: rgba(255,255,255,0.14);
+            transform: translateY(-6px);
+            border-color: rgba(201, 162, 39, 0.4);
+        }
+
+        .islamic-card i {
+            font-size: 2.2rem;
+            color: var(--secondary-light);
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .islamic-card h3 {
+            font-size: 1.15rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .islamic-card p {
+            font-size: 0.9rem;
+            opacity: 0.85;
+            line-height: 1.6;
+        }
+
+        /* Process */
+        .process {
+            background: white;
+        }
+
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+            position: relative;
+        }
+
+        .process-steps::before {
+            content: '';
+            position: absolute;
+            top: 50px;
+            left: 10%;
+            right: 10%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary), var(--primary));
+            z-index: 0;
+            opacity: 0.3;
+        }
+
+        .process-step {
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .step-number {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.2rem;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: white;
+            box-shadow: 0 8px 25px rgba(13, 115, 119, 0.3);
+            border: 4px solid white;
+        }
+
+        .process-step h3 {
+            font-size: 1.15rem;
+            margin-bottom: 0.5rem;
+            color: var(--bg-dark);
+        }
+
+        .process-step p {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        /* Contact */
+        .contact {
+            background: var(--bg);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 3rem;
+        }
+
+        .contact-info {
+            background: linear-gradient(160deg, var(--bg-dark), var(--primary-dark));
+            border-radius: 24px;
+            padding: 2.5rem;
+            color: white;
+        }
+
+        .contact-info h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .contact-info > p {
+            opacity: 0.85;
+            margin-bottom: 2rem;
+            font-size: 0.95rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-item i {
+            width: 44px;
+            height: 44px;
+            background: rgba(255,255,255,0.12);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--secondary-light);
+            flex-shrink: 0;
+        }
+
+        .contact-item strong {
+            display: block;
+            margin-bottom: 0.2rem;
+            font-size: 0.95rem;
+        }
+
+        .contact-item span {
+            opacity: 0.8;
+            font-size: 0.9rem;
+        }
+
+        .contact-form {
+            background: white;
+            border-radius: 24px;
+            padding: 2.5rem;
+            box-shadow: var(--shadow);
+        }
+
+        .contact-form h3 {
+            font-size: 1.4rem;
+            margin-bottom: 1.5rem;
+            color: var(--bg-dark);
+        }
+
+        .form-group {
+            margin-bottom: 1.2rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 0.4rem;
+            font-size: 0.9rem;
+            color: var(--text);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.85rem 1.1rem;
+            border: 1.5px solid #e0e8e8;
+            border-radius: 12px;
+            font-family: inherit;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            background: var(--bg);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 4px rgba(13, 115, 119, 0.1);
+            background: white;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .btn-submit {
+            width: 100%;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+            padding: 1rem;
+            font-size: 1.05rem;
+            box-shadow: 0 6px 20px rgba(13, 115, 119, 0.3);
+        }
+
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(13, 115, 119, 0.4);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--bg-dark);
+            color: white;
+            padding: 4rem 1.5rem 2rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-brand .logo {
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .footer-brand .logo-icon {
+            background: linear-gradient(135deg, var(--secondary), var(--secondary-light));
+            color: var(--bg-dark);
+        }
+
+        .footer-brand p {
+            opacity: 0.75;
+            font-size: 0.95rem;
+            line-height: 1.7;
+            max-width: 300px;
+        }
+
+        .footer h4 {
+            font-size: 1.1rem;
+            margin-bottom: 1.2rem;
+            color: var(--secondary-light);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.6rem;
+        }
+
+        .footer-links a {
+            color: rgba(255,255,255,0.75);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary-light);
+            padding-left: 4px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .footer-bottom p {
+            opacity: 0.6;
+            font-size: 0.9rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 0.8rem;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background: var(--secondary);
+            color: var(--bg-dark);
+            transform: translateY(-3px);
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-slogan {
+                justify-content: center;
+            }
+
+            .hero-slogan::before {
+                display: none;
+            }
+
+            .hero-desc {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .hero-stats {
+                justify-content: center;
+            }
+
+            .hero-visual {
+                order: -1;
+            }
+
+            .about-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .islamic-grid,
+            .process-steps {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .process-steps::before {
+                display: none;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: white;
+                flex-direction: column;
+                padding: 1rem;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+                gap: 0.3rem;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .mobile-toggle {
+                display: block;
+            }
+
+            .services-grid,
+            .islamic-grid,
+            .process-steps,
+            .about-features,
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-stats {
+                gap: 1.5rem;
+            }
+
+            .section {
+                padding: 3.5rem 1.2rem;
+            }
+        }
+
+        /* Smooth reveal animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <img src="logo.jfif" alt="মুক্তির পথ - ধৈর্য মাদক থেকে মুক্তির পথ">
+            </a>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home" class="active">হোম</a></li>
+                    <li><a href="#about">আমাদের সম্পর্কে</a></li>
+                    <li><a href="#services">সেবাসমূহ</a></li>
+                    <li><a href="#islamic">ইসলামিক পদ্ধতি</a></li>
+                    <li><a href="#process">চিকিৎসা প্রক্রিয়া</a></li>
+                    <li><a href="#contact" class="nav-cta">যোগাযোগ</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <i class="fas fa-star-and-crescent"></i>
+                    ইসলামিক নিয়মে নিরাময়
+                </div>
+                <h1>মুক্তির পথ</h1>
+                <p class="hero-slogan">ধৈর্য মাদক থেকে মুক্তির পথ</p>
+                <p class="hero-desc">
+                    মাদকাসক্তদের জন্য একটি নিরাপদ ও আধ্যাত্মিক নিরাময় কেন্দ্র। 
+                    পাঁচ ওয়াক্ত নামাজ, আমল ও ইসলামিক নিয়মাবলি অনুসরণ করে 
+                    পূর্ণাঙ্গ চিকিৎসা ও পুনর্বাসন সেবা প্রদান করা হয়।
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-phone-alt"></i>
+                        এখনই যোগাযোগ করুন
+                    </a>
+                    <a href="#about" class="btn btn-outline">
+                        <i class="fas fa-info-circle"></i>
+                        আরও জানুন
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">৫০০+</span>
+                        <span class="stat-label">সফল নিরাময়</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">১০+</span>
+                        <span class="stat-label">বছরের অভিজ্ঞতা</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">২৪/৭</span>
+                        <span class="stat-label">সেবা উপলব্ধ</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-card">
+                    <div class="hero-card-icon">
+                        <i class="fas fa-hands-praying"></i>
+                    </div>
+                    <h3>আল্লাহর উপর ভরসা</h3>
+                    <p>ধৈর্য ও ইমানের মাধ্যমে মাদকের শৃঙ্খল থেকে মুক্তি</p>
+                    <div class="quran">
+                        <span class="arabic">وَاصْبِرْ فَإِنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُحْسِنِينَ</span>
+                        "ধৈর্য ধরো, নিশ্চয় আল্লাহ সৎকর্মশীলদের পুরস্কার নষ্ট করেন না"
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">আমাদের পরিচয়</span>
+                <h2>মুক্তির পথ সম্পর্কে</h2>
+                <p>মাদকাসক্তদের শারীরিক, মানসিক ও আধ্যাত্মিক নিরাময়ের জন্য নিবেদিত একটি ইসলামিক পুনর্বাসন কেন্দ্র</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-image reveal">
+                    <div class="about-image-main">
+                        <i class="fas fa-kaaba"></i>
+                    </div>
+                    <div class="about-float">
+                        <i class="fas fa-heart"></i>
+                        <div>
+                            <strong>পূর্ণ নিরাময়</strong>
+                            <span>শরীর, মন ও রূহ</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content reveal">
+                    <h3>ধৈর্যই মুক্তির চাবিকাঠি</h3>
+                    <p>
+                        <strong>মুক্তির পথ</strong> একটি বিশেষায়িত মাদকাসক্তি নিরাময় কেন্দ্র, 
+                        যেখানে ইসলামিক শরিয়ত ও সুন্নাহর আলোকে মাদকাসক্ত ভাইদের 
+                        চিকিৎসা ও পুনর্বাসন করা হয়।
+                    </p>
+                    <p>
+                        আমরা বিশ্বাস করি যে মাদক আসক্তি শুধু শারীরিক সমস্যা নয় — 
+                        এটি রূহের অসুস্থতাও। তাই এখানে চিকিৎসার পাশাপাশি 
+                        পাঁচ ওয়াক্ত নামাজ, কুরআন তিলাওয়াত, যিকির ও আমলের মাধ্যমে 
+                        আধ্যাত্মিক শক্তি বৃদ্ধি করা হয়।
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-pray"></i>
+                            <span>৫ ওয়াক্ত নামাজ</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-book-quran"></i>
+                            <span>কুরআন ও আমল</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-user-md"></i>
+                            <span>বিশেষজ্ঞ চিকিৎসা</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-home"></i>
+                            <span>নিরাপদ পরিবেশ</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">আমাদের সেবা</span>
+                <h2>সেবাসমূহ</h2>
+                <p>মাদকাসক্তদের পূর্ণাঙ্গ নিরাময়ের জন্য বিশেষায়িত সেবা প্রদান করা হয়</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-notes-medical"></i>
+                    </div>
+                    <h3>মেডিকেল ডিটক্সিফিকেশন</h3>
+                    <p>বিশেষজ্ঞ চিকিৎসকের তত্ত্বাবধানে নিরাপদ ও বৈজ্ঞানিক পদ্ধতিতে শরীর থেকে মাদকের প্রভাব দূর করা হয়।</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>মানসিক কাউন্সেলিং</h3>
+                    <p>অভিজ্ঞ কাউন্সেলরদের মাধ্যমে মানসিক শক্তি ফিরিয়ে আনা এবং আসক্তির মূল কারণ চিহ্নিত করে সমাধান দেওয়া হয়।</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-mosque"></i>
+                    </div>
+                    <h3>ইসলামিক থেরাপি</h3>
+                    <p>নামাজ, যিকির, দোয়া ও আমলের মাধ্যমে রূহকে শক্তিশালী করা এবং আল্লাহর নৈকট্য অর্জনের সুযোগ দেওয়া হয়।</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>গ্রুপ থেরাপি</h3>
+                    <p>একসাথে থাকা ভাইদের সাথে অভিজ্ঞতা শেয়ার করে একে অপরকে সাহায্য করা এবং উৎসাহ দেওয়া হয়।</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>শারীরিক ব্যায়াম</h3>
+                    <p>নিয়মিত ব্যায়াম ও স্বাস্থ্যকর খাবারের মাধ্যমে শরীরকে সুস্থ ও শক্তিশালী করে তোলা হয়।</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>পারিবারিক সহায়তা</h3>
+                    <p>পরিবারের সদস্যদের কাউন্সেলিং ও প্রশিক্ষণ দিয়ে রোগীর পুনর্বাসন প্রক্রিয়ায় সহায়তা করা হয়।</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Islamic Approach -->
+    <section class="section islamic" id="islamic">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">আমাদের বিশেষত্ব</span>
+                <h2>ইসলামিক নিয়মে সেবা</h2>
+                <p>শুধু শারীরিক চিকিৎসা নয় — রূহের চিকিৎসাও আমাদের অগ্রাধিকার</p>
+            </div>
+            <div class="islamic-grid">
+                <div class="islamic-card reveal">
+                    <i class="fas fa-pray"></i>
+                    <h3>৫ ওয়াক্ত নামাজ</h3>
+                    <p>প্রতিদিন পাঁচ ওয়াক্ত নামাজ জামাতে আদায় করা হয়। নামাজের মাধ্যমে আত্মনিয়ন্ত্রণ ও ধৈর্য শেখা হয়।</p>
+                </div>
+                <div class="islamic-card reveal">
+                    <i class="fas fa-book-open"></i>
+                    <h3>কুরআন তিলাওয়াত</h3>
+                    <p>প্রতিদিন কুরআন পড়া ও শোনা হয়। কুরআনের আয়াত হৃদয়ে প্রশান্তি ও শক্তি এনে দেয়।</p>
+                </div>
+                <div class="islamic-card reveal">
+                    <i class="fas fa-hands"></i>
+                    <h3>যিকির ও আমল</h3>
+                    <p>নিয়মিত যিকির, তাসবিহ ও বিভিন্ন আমলের মাধ্যমে আল্লাহর স্মরণে মনকে ব্যস্ত রাখা হয়।</p>
+                </div>
+                <div class="islamic-card reveal">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <h3>দ্বীনি শিক্ষা</h3>
+                    <p>ইসলামের মৌলিক শিক্ষা, হালাল-হারাম ও নৈতিকতা বিষয়ে নিয়মিত ক্লাস পরিচালনা করা হয়।</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section process" id="process">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">চিকিৎসা ধাপ</span>
+                <h2>নিরাময় প্রক্রিয়া</h2>
+                <p>ধাপে ধাপে সম্পূর্ণ সুস্থতা অর্জনের পথ</p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step reveal">
+                    <div class="step-number">১</div>
+                    <h3>ভর্তি ও মূল্যায়ন</h3>
+                    <p>প্রাথমিক স্বাস্থ্য পরীক্ষা ও আসক্তির মাত্রা নির্ধারণ</p>
+                </div>
+                <div class="process-step reveal">
+                    <div class="step-number">২</div>
+                    <h3>ডিটক্স ও চিকিৎসা</h3>
+                    <p>মেডিকেল তত্ত্বাবধানে শরীর পরিশুদ্ধকরণ</p>
+                </div>
+                <div class="process-step reveal">
+                    <div class="step-number">৩</div>
+                    <h3>থেরাপি ও আমল</h3>
+                    <p>মানসিক কাউন্সেলিং ও ইসলামিক আমল</p>
+                </div>
+                <div class="process-step reveal">
+                    <div class="step-number">৪</div>
+                    <h3>পুনর্বাসন</h3>
+                    <p>সমাজে ফিরে যাওয়ার প্রস্তুতি ও ফলোআপ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">যোগাযোগ</span>
+                <h2>আমাদের সাথে যোগাযোগ করুন</h2>
+                <p>মাদকের শৃঙ্খল থেকে মুক্তির প্রথম পদক্ষেপ নিন আজই</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <h3>যোগাযোগের তথ্য</h3>
+                    <p>যেকোনো প্রশ্ন বা ভর্তির জন্য আমাদের সাথে যোগাযোগ করুন। আমরা ২৪ ঘণ্টা সেবা দিয়ে থাকি।</p>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>ঠিকানা</strong>
+                            <span>লালন টাওয়ার শপিং কমপ্লেক্স, লিফটের-০৫<br>হেমায়তপুর বাস স্ট্যান্ড, সাভার-১৩৪৭, ঢাকা</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <strong>ফোন / WhatsApp</strong>
+                            <span>
+                                <a href="tel:+8801877770744" style="color: inherit; text-decoration: none;">+880 1877-770744</a><br>
+                                <a href="https://wa.me/8801877770744" target="_blank" style="color: #25D366; text-decoration: none;">
+                                    <i class="fab fa-whatsapp"></i> WhatsApp করুন
+                                </a>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>ইমেইল</strong>
+                            <span><a href="mailto:muktirpoth92@gmail.com" style="color: inherit; text-decoration: none;">muktirpoth92@gmail.com</a></span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <strong>সেবার সময়</strong>
+                            <span>২৪ ঘণ্টা / ৭ দিন</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form reveal">
+                    <h3>বার্তা পাঠান</h3>
+                    <p style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 1.2rem;">
+                        ফর্ম পূরণ করে পাঠালে সরাসরি WhatsApp-এ মেসেজ যাবে। আমরা দ্রুত জবাব দেব ইনশাআল্লাহ।
+                    </p>
+                    <form id="contactForm" onsubmit="handleSubmit(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">আপনার নাম *</label>
+                                <input type="text" id="name" name="name" required placeholder="পূর্ণ নাম লিখুন" autocomplete="name">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">মোবাইল নম্বর *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="01XXXXXXXXX" pattern="[0-9]{11}" title="১১ ডিজিটের মোবাইল নম্বর লিখুন">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="relation">সম্পর্ক</label>
+                            <select id="relation" name="relation">
+                                <option value="">নির্বাচন করুন</option>
+                                <option value="নিজেই রোগী">নিজেই রোগী</option>
+                                <option value="পরিবারের সদস্য">পরিবারের সদস্য</option>
+                                <option value="বন্ধু/আত্মীয়">বন্ধু/আত্মীয়</option>
+                                <option value="অন্যান্য">অন্যান্য</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">বার্তা / বিস্তারিত *</label>
+                            <textarea id="message" name="message" required placeholder="আপনার সমস্যা বা প্রশ্ন লিখুন..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-submit" id="submitBtn">
+                            <i class="fab fa-whatsapp"></i>
+                            WhatsApp-এ পাঠান
+                        </button>
+                        <p style="text-align: center; margin-top: 1rem; font-size: 0.85rem; color: var(--text-light);">
+                            অথবা সরাসরি কল করুন: <a href="tel:+8801877770744" style="color: var(--primary); font-weight: 600;">+880 1877-770744</a>
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <img src="logo.jfif" alt="মুক্তির পথ">
+                    </a>
+                    <p>
+                        ধৈর্য মাদক থেকে মুক্তির পথ। ইসলামিক নিয়মে মাদকাসক্তদের 
+                        পূর্ণাঙ্গ নিরাময় ও পুনর্বাসন সেবা।
+                    </p>
+                </div>
+                <div>
+                    <h4>দ্রুত লিংক</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">হোম</a></li>
+                        <li><a href="#about">আমাদের সম্পর্কে</a></li>
+                        <li><a href="#services">সেবাসমূহ</a></li>
+                        <li><a href="#islamic">ইসলামিক পদ্ধতি</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>সেবা</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">ডিটক্সিফিকেশন</a></li>
+                        <li><a href="#services">কাউন্সেলিং</a></li>
+                        <li><a href="#islamic">ইসলামিক থেরাপি</a></li>
+                        <li><a href="#process">পুনর্বাসন</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>যোগাযোগ</h4>
+                    <ul class="footer-links">
+                        <li><a href="#contact">ফোন করুন</a></li>
+                        <li><a href="#contact">ইমেইল পাঠান</a></li>
+                        <li><a href="#contact">ঠিকানা</a></li>
+                        <li><a href="#contact">ভর্তি ফর্ম</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© ২০২৬ মুক্তির পথ। সর্বস্বত্ব সংরক্ষিত।</p>
+                <div class="social-links">
+                    <a href="https://facebook.com/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://wa.me/8801877770744" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://youtube.com/" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        mobileToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            const icon = mobileToggle.querySelector('i');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-times');
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                const icon = mobileToggle.querySelector('i');
+                icon.classList.add('fa-bars');
+                icon.classList.remove('fa-times');
+            });
+        });
+
+        // Header scroll effect
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Active nav link on scroll
+        const sections = document.querySelectorAll('section[id]');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                if (scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Reveal on scroll
+        const reveals = document.querySelectorAll('.reveal');
+        const revealOnScroll = () => {
+            reveals.forEach(el => {
+                const windowHeight = window.innerHeight;
+                const elementTop = el.getBoundingClientRect().top;
+                if (elementTop < windowHeight - 80) {
+                    el.classList.add('active');
+                }
+            });
+        };
+        window.addEventListener('scroll', revealOnScroll);
+        revealOnScroll();
+
+        // WhatsApp নম্বর (দেশ কোড সহ, + ছাড়া)
+        const YOUR_WHATSAPP_NUMBER = "8801877770744";
+
+        // Form submit → WhatsApp-এ মেসেজ পাঠায়
+        function handleSubmit(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('name').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const relation = document.getElementById('relation').value || "উল্লেখ নেই";
+            const message = document.getElementById('message').value.trim();
+
+            if (!name || !phone || !message) {
+                alert("অনুগ্রহ করে সব প্রয়োজনীয় তথ্য পূরণ করুন।");
+                return;
+            }
+
+            // WhatsApp মেসেজ তৈরি
+            const text = 
+`🌿 *মুক্তির পথ* - নতুন যোগাযোগ
+
+👤 *নাম:* ${name}
+📞 *মোবাইল:* ${phone}
+👥 *সম্পর্ক:* ${relation}
+
+📝 *বার্তা:*
+${message}
+
+---
+ওয়েবসাইট থেকে পাঠানো হয়েছে।`;
+
+            // WhatsApp লিংক খোলা
+            const whatsappURL = `https://wa.me/${YOUR_WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+            
+            // নতুন ট্যাবে WhatsApp খুলবে
+            window.open(whatsappURL, '_blank');
+
+            // সফল মেসেজ দেখানো
+            const btn = document.getElementById('submitBtn');
+            const originalHTML = btn.innerHTML;
+            btn.innerHTML = '<i class="fas fa-check"></i> পাঠানো হয়েছে!';
+            btn.style.background = 'linear-gradient(135deg, #25D366, #128C7E)';
+            btn.disabled = true;
+
+            setTimeout(() => {
+                btn.innerHTML = originalHTML;
+                btn.style.background = '';
+                btn.disabled = false;
+                e.target.reset();
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
